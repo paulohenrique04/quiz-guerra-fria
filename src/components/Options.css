@@ -1,0 +1,29 @@
+.options {
+    background-color: #D9CBB9;
+    border-radius: .5rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    opacity: .8;
+    transition: 0.4s;
+}
+
+.options:hover {
+    opacity: 1;
+}
+
+#options-container .options p {
+    margin-bottom: 0;
+}
+
+.correct {
+    background-color: #0abb0a;
+    font-weight: bold;;
+    opacity: 1;
+}
+
+.wrong {
+    background-color: #bb0a0a;
+    font-weight: bold;
+    opacity: 0.4;
+}

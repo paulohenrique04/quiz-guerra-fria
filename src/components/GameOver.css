@@ -1,0 +1,34 @@
+#gameover {
+    text-align: center;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+#gameover h2, #gameover p {
+    margin-bottom: 1rem;
+}
+
+#gameover p {
+    color: #2D3348;
+}
+
+#gameover img {
+    margin: 2rem;
+    height: 200px;
+}
+
+#gameover button {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: .8rem 1.5rem;
+  background: linear-gradient(90deg, #E4472E 0%, #F05A40 100%);
+  border-radius: 3rem;
+  border: none;
+  color: white;
+}
+
+#gameover button:hover {
+  background: linear-gradient(90deg, #F05A40 0% , #E4472E 100%);
+}

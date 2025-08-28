@@ -1,0 +1,32 @@
+#welcome {
+    text-align: center;
+    max-width: 500px;
+}
+
+#welcome h2, #welcome p {
+    margin-bottom: 1rem;
+}
+
+#welcome p {
+    color: #2D3348;
+}
+
+#welcome img {
+    margin-top: 2rem;
+    max-width: 80%;
+}
+
+#welcome button {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.2rem;
+  padding: .8rem 1.5rem;
+  background: linear-gradient(90deg, #E4472E 0%, #F05A40 100%);
+  border-radius: 3rem;
+  border: none;
+  color: white;
+}
+
+#welcome button:hover {
+  background: linear-gradient(90deg, #F05A40 0% , #E4472E 100%);
+}

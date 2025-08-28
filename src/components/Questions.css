@@ -1,0 +1,86 @@
+#questions {
+    text-align: center;
+    max-width: 500px;
+    background-color: #f3d5ae;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+#questions h2, #questions p {
+    margin-bottom: 2rem;
+}
+
+#questions p {
+    margin-bottom: 1rem;
+}
+
+/* Questions.css */
+.help-container {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 15px 0;
+    animation: fadeIn 0.3s ease-in;
+}
+
+.help-text {
+    color: #856404;
+    margin: 0;
+    font-style: italic;
+}
+
+.actions-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+/* Estilo para o botão de dica */
+.help-button {
+    background-color: #17a2b8;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 12px 20px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(23, 162, 184, 0.3);
+}
+
+.help-button:hover {
+    background-color: #138496;
+    transform: translateY(-2px);
+}
+
+.help-button:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Estilo para o botão de próxima pergunta */
+.next-button {
+    background-color: #28a745;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 12px 20px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 6px rgba(40, 167, 69, 0.3);
+}
+
+.next-button:hover {
+    background-color: #218838;
+    transform: translateY(-2px);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
